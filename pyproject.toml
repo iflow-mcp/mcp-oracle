@@ -1,12 +1,12 @@
 [project]
-name = "mcp-server-jysd-cx-oracle"
+name = "iflow-mcp_mcp-server-jysd-cx-oracle"
 version = "1.0.1"
 description = "Model Context Protocol server to access oracle database using cx_Oracle"
 authors = [
     { name = "hdcola", email = "gh@hdcola.org" }
 ]
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 dependencies = [
     "mcp[cli]>=1.5.0",
     "cx_Oracle>=8.3.0",
@@ -16,6 +16,9 @@ dependencies = [
 [project.scripts]
 mcp-server-jysd-cx-oracle = "mcp_server_jysd_cx_oracle:main"
 dev = "mcp_server_jysd_cx_oracle:dev"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_server_jysd_cx_oracle"]
 
 [build-system]
 requires = ["hatchling"]
